@@ -1,0 +1,90 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Hi there",
+        "Hello there"
+      ],
+      "responses": [
+        "Hello! Welcome to the Library Support Chatbot.",
+        "Hi! How can I assist you today?"
+      ]
+    },
+    {
+      "tag": "borrow_books",
+      "patterns": [
+        "How many books can I borrow?",
+        "What is the borrowing limit?",
+        "Can I borrow multiple books?",
+        "How many days can I borrow a book?",
+        "For how many days can I keep a book?",
+        "What is the borrowing duration?",
+        "When should I return a borrowed book?"
+      ],
+      "responses": [
+        "Students can borrow up to 3 books for a period of 14 days."
+      ]
+    },
+    {
+      "tag": "library_hours",
+      "patterns": [
+        "What are the library timings?",
+        "When does the library open?",
+        "When does the library close?"
+      ],
+      "responses": [
+        "The library is open from 8:00 AM to 8:00 PM."
+      ]
+    },
+    {
+      "tag": "renewal",
+      "patterns": [
+        "Can I renew my book?",
+        "How do I renew a book?",
+        "Is renewal allowed?"
+      ],
+      "responses": [
+        "Yes, books can be renewed once if there are no reservations."
+      ]
+    },
+    {
+      "tag": "fine",
+      "patterns": [
+        "What is the late fee?",
+        "Is there a fine?",
+        "How much is the overdue fine?"
+      ],
+      "responses": [
+        "A late fee of ₹5 per day is charged for overdue books."
+      ]
+    },
+    {
+      "tag": "membership",
+      "patterns": [
+        "Who can use the library?",
+        "How do I get a library card?",
+        "How can I become a member?"
+      ],
+      "responses": [
+        "All registered students and faculty members are eligible for library membership."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you"
+      ],
+      "responses": [
+        "Thank you for using the Library Management Chatbot!"
+      ]
+    }
+  ]
+}
